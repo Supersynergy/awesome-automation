@@ -151,12 +151,12 @@ _Agents that operate browsers, desktops and devices on a user's behalf._
 
 ### Agent Frameworks and Protocols
 
-- [AutoGen](https://github.com/microsoft/autogen) - Framework for building multi-agent AI applications.
 - [Composio](https://github.com/ComposioHQ/composio) - Tool and integration layer that connects agents to external applications.
 - [CrewAI](https://github.com/crewAIInc/crewAI) - Framework for orchestrating role-playing autonomous agents.
 - [Langflow](https://github.com/langflow-ai/langflow) - Visual framework for building and deploying agent and RAG workflows.
 - [LangGraph](https://github.com/langchain-ai/langgraph) - Library for building stateful, long-running agents as graphs.
 - [Mastra](https://github.com/mastra-ai/mastra) - TypeScript framework for agents, workflows and retrieval.
+- [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) - Framework for building, orchestrating and deploying AI agents and multi-agent workflows in Python and .NET.
 - [Model Context Protocol Servers](https://github.com/modelcontextprotocol/servers) - Reference implementations of MCP servers for common tools and data sources.
 - [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) - Lightweight Python framework for multi-agent workflows.
 - [OpenHands](https://github.com/OpenHands/OpenHands) - Platform for software-development agents that write code, run commands and browse the web.
