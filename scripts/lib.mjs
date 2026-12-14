@@ -55,7 +55,7 @@ export function render(root) {
     out.push(`- [${s.title}](#${anchor(s.title)})`);
     for (const c of s.children) out.push(`  - [${c.title}](#${anchor(c.title)})`);
   }
-  out.push('- [Contributing](#contributing)', '');
+  out.push('');
   const walk = (n) => {
     out.push(`${'#'.repeat(n.level + 1)} ${n.title}`, '');
     n.intro.forEach((l) => out.push(l.startsWith('>') ? l : `_${l}_`, ''));
