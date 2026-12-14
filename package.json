@@ -6,7 +6,7 @@
   "license": "CC0-1.0",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "test": "node --test test/",
+    "test": "node --test",
     "verify": "node scripts/verify-repos.mjs"
   }
 }

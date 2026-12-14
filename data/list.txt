@@ -68,7 +68,7 @@ Workflow Use | browser-use/workflow-use | Records browser workflows and replays 
 Agent S | simular-ai/Agent-S | Open agentic framework that uses computers like a human.
 Mobile MCP | mobile-next/mobile-mcp | MCP server for automating iOS and Android devices, simulators and emulators.
 ## Agent Frameworks and Protocols
-AutoGen | microsoft/autogen | Framework for building multi-agent AI applications.
+Microsoft Agent Framework | microsoft/agent-framework | Framework for building, orchestrating and deploying AI agents and multi-agent workflows in Python and .NET.
 CrewAI | crewAIInc/crewAI | Framework for orchestrating role-playing autonomous agents.
 LangGraph | langchain-ai/langgraph | Library for building stateful, long-running agents as graphs.
 Mastra | mastra-ai/mastra | TypeScript framework for agents, workflows and retrieval.
@@ -382,7 +382,7 @@ Invoke | pyinvoke/invoke | Python task execution tool and library.
 just | casey/just | Handy command runner that saves and runs project-specific commands.
 mise | jdx/mise | Polyglot tool version manager, environment manager and task runner.
 Plumbum | tomerfiliba/plumbum | Shell combinators library for writing shell-like Python scripts.
-Task | go-task/task | Task runner and build tool written in Go with a simple YAML schema.
+Task | go-task/task | Runner and build tool written in Go with a simple YAML schema.
 zx | google/zx | Tool for writing better shell scripts in JavaScript.
 ## Scheduling and Watching
 entr | eradman/entr | Runs arbitrary commands when files change.

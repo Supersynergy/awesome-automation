@@ -53,9 +53,6 @@
 - [Learning Resources](#learning-resources)
   - [Guides and Courses](#guides-and-courses)
   - [Example Projects](#example-projects)
-- [Related Lists](#related-lists)
-- [Contributing](#contributing)
-- [License](#license)
 
 ## Workflow Automation
 
@@ -151,12 +148,12 @@ _Agents that operate browsers, desktops and devices on a user's behalf._
 
 ### Agent Frameworks and Protocols
 
-- [AutoGen](https://github.com/microsoft/autogen) - Framework for building multi-agent AI applications.
 - [Composio](https://github.com/ComposioHQ/composio) - Tool and integration layer that connects agents to external applications.
 - [CrewAI](https://github.com/crewAIInc/crewAI) - Framework for orchestrating role-playing autonomous agents.
 - [Langflow](https://github.com/langflow-ai/langflow) - Visual framework for building and deploying agent and RAG workflows.
 - [LangGraph](https://github.com/langchain-ai/langgraph) - Library for building stateful, long-running agents as graphs.
 - [Mastra](https://github.com/mastra-ai/mastra) - TypeScript framework for agents, workflows and retrieval.
+- [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) - Framework for building, orchestrating and deploying AI agents and multi-agent workflows in Python and .NET.
 - [Model Context Protocol Servers](https://github.com/modelcontextprotocol/servers) - Reference implementations of MCP servers for common tools and data sources.
 - [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) - Lightweight Python framework for multi-agent workflows.
 - [OpenHands](https://github.com/OpenHands/OpenHands) - Platform for software-development agents that write code, run commands and browse the web.
@@ -536,7 +533,7 @@ _Playwright, Selenium and WebdriverIO also work as test runners; they are listed
 - [just](https://github.com/casey/just) - Handy command runner that saves and runs project-specific commands.
 - [mise](https://github.com/jdx/mise) - Polyglot tool version manager, environment manager and task runner.
 - [Plumbum](https://github.com/tomerfiliba/plumbum) - Shell combinators library for writing shell-like Python scripts.
-- [Task](https://github.com/go-task/task) - Task runner and build tool written in Go with a simple YAML schema.
+- [Task](https://github.com/go-task/task) - Runner and build tool written in Go with a simple YAML schema.
 - [zx](https://github.com/google/zx) - Tool for writing better shell scripts in JavaScript.
 
 ### Scheduling and Watching
@@ -595,7 +592,5 @@ _Documentation and articles worth reading before choosing tools._
 ## Contributing
 
 Contributions are welcome. Read the [contribution guidelines](CONTRIBUTING.md) first.
-
-## License
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
