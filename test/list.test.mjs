@@ -62,7 +62,8 @@ test('every section has content and the table of contents matches the headings',
 test('README starts with the title and the Awesome badge, ends with the CC0 license', () => {
   const md = readFileSync(README, 'utf8');
   assert.match(md, /^# Awesome Automation \[!\[Awesome\]\(https:\/\/awesome\.re\/badge\.svg\)\]\(https:\/\/awesome\.re\)\n/);
-  assert.match(md, /## License\n\n\[!\[CC0\]/);
+  assert.doesNotMatch(md, /## License/);
+  assert.match(md, /\[!\[CC0\]/);
   assert.ok(SOURCE.pathname.endsWith('data/list.txt'));
 });
 

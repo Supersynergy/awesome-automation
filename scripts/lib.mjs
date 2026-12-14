@@ -55,7 +55,7 @@ export function render(root) {
     out.push(`- [${s.title}](#${anchor(s.title)})`);
     for (const c of s.children) out.push(`  - [${c.title}](#${anchor(c.title)})`);
   }
-  out.push('- [Contributing](#contributing)', '- [License](#license)', '');
+  out.push('- [Contributing](#contributing)', '');
   const walk = (n) => {
     out.push(`${'#'.repeat(n.level + 1)} ${n.title}`, '');
     n.intro.forEach((l) => out.push(l.startsWith('>') ? l : `_${l}_`, ''));
@@ -70,8 +70,6 @@ export function render(root) {
     '## Contributing',
     '',
     'Contributions are welcome. Read the [contribution guidelines](CONTRIBUTING.md) first.',
-    '',
-    '## License',
     '',
     '[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)',
     '',

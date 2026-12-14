@@ -382,7 +382,7 @@ Invoke | pyinvoke/invoke | Python task execution tool and library.
 just | casey/just | Handy command runner that saves and runs project-specific commands.
 mise | jdx/mise | Polyglot tool version manager, environment manager and task runner.
 Plumbum | tomerfiliba/plumbum | Shell combinators library for writing shell-like Python scripts.
-Task | go-task/task | Task runner and build tool written in Go with a simple YAML schema.
+Task | go-task/task | Runner and build tool written in Go with a simple YAML schema.
 zx | google/zx | Tool for writing better shell scripts in JavaScript.
 ## Scheduling and Watching
 entr | eradman/entr | Runs arbitrary commands when files change.

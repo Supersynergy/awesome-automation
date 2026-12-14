@@ -55,7 +55,6 @@
   - [Example Projects](#example-projects)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
-- [License](#license)
 
 ## Workflow Automation
 
@@ -536,7 +535,7 @@ _Playwright, Selenium and WebdriverIO also work as test runners; they are listed
 - [just](https://github.com/casey/just) - Handy command runner that saves and runs project-specific commands.
 - [mise](https://github.com/jdx/mise) - Polyglot tool version manager, environment manager and task runner.
 - [Plumbum](https://github.com/tomerfiliba/plumbum) - Shell combinators library for writing shell-like Python scripts.
-- [Task](https://github.com/go-task/task) - Task runner and build tool written in Go with a simple YAML schema.
+- [Task](https://github.com/go-task/task) - Runner and build tool written in Go with a simple YAML schema.
 - [zx](https://github.com/google/zx) - Tool for writing better shell scripts in JavaScript.
 
 ### Scheduling and Watching
@@ -595,7 +594,5 @@ _Documentation and articles worth reading before choosing tools._
 ## Contributing
 
 Contributions are welcome. Read the [contribution guidelines](CONTRIBUTING.md) first.
-
-## License
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
