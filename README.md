@@ -53,7 +53,6 @@
 - [Learning Resources](#learning-resources)
   - [Guides and Courses](#guides-and-courses)
   - [Example Projects](#example-projects)
-- [Related Lists](#related-lists)
 - [Contributing](#contributing)
 
 ## Workflow Automation

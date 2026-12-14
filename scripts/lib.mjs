@@ -51,7 +51,7 @@ export function render(root) {
   const out = [];
   out.push(`# ${TITLE} [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)`, '', `> ${TAGLINE}`, '');
   out.push('## Contents', '');
-  for (const s of root.children) {
+  for (const s of root.children.filter((c) => c.title !== 'Related Lists')) {
     out.push(`- [${s.title}](#${anchor(s.title)})`);
     for (const c of s.children) out.push(`  - [${c.title}](#${anchor(c.title)})`);
   }
